@@ -1,0 +1,47 @@
+Company Information
+
+Company Name: Everest Tech Solutions
+
+Founded: 2021
+
+Head Office: Kathmandu, Nepal
+
+Employees: 25
+
+Services:
+
+* Web Development
+* Mobile App Development
+* AI Solutions
+* Cloud Deployment
+
+Working Hours:
+Sunday to Friday
+9:00 AM to 6:00 PM
+
+CEO:
+Aarav Sharma
+
+Support Email:
+[support@everesttech.com](mailto:support@everesttech.com)
+
+Phone:
++977-1-555-1234
+
+Mission:
+To build simple, reliable, and affordable software solutions for businesses.
+
+Vision:
+To become one of Nepal's leading software development companies.
+
+Core Technologies:
+
+* Python
+* FastAPI
+* React
+* MySQL
+* Docker
+* ChromaDB
+
+Popular Product:
+Everest CRM, a customer relationship management system for small and medium businesses.
